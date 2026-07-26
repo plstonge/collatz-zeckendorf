@@ -42,13 +42,12 @@ For example, starting with $n_0=6$:
 * $2$: `10`, needs to `>> 1`
 * $1$: `1`, needs to `>> 1`
 
+The case of $n_0=1$:
+* 1 * 2 = 2 => `10`
+* `10 >> 1` = `1` => 1
+
 ## Conclusion
 
-The above defined rule seems to always converge to 1.
-* The case of $n_0=1$:
-  * 1 * 2 = 2 => `10`
-  * `10 >> 1` = `1` => 1
-
-This has been tested with all integers up to 65535, with the longest path with $n_0 = 51398$.
-* 205 iterations
-* Peak value = 388268
+The above defined rule seems to always converge to 1. This has been tested with
+all integers up to 65535, with the longest path with $n_0 = 51398$ (205
+iterations, with a peak value of 388268).
